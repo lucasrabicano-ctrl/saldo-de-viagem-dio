@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Saldo de Viagem
+
+- Keep fixtures in `src/lib/demo-data.ts`, pure financial operations in `src/lib/finance.ts`, and deterministic intent routing in `src/lib/chat.ts`, so every visible number can be traced and tested independently of the UI.
+- Keep all Etapa 1 behavior client-only; document future MCP integrations in README without importing clients, credentials, or live financial data into the app.
+- Treat checking balance as current fixture data and transactions as history; never subtract historical expenses again or include credit-card debt in purchase simulations.
+- Use the semantic petroleum/cream design tokens in `src/styles.css` and the Newsreader/DM Sans pairing for the editorial interface; do not add banking marks or logos.
