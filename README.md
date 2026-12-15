@@ -1,5 +1,7 @@
 # Saldo de Viagem
 
+[Abra a demonstração publicada](https://saldo-de-viagem-dio.lovable.app/)
+
 Aplicação web responsiva para o exercício educacional do bootcamp Bradesco/DIO. O cenário é uma agência de viagens fictícia no momento em que uma pessoa avalia se um pacote cabe no orçamento.
 
 **Etapa 1 — demonstração local.** A interface usa exclusivamente fixtures TypeScript, sem conexão ao vivo com instituições financeiras. Não há login, banco de dados, backend de negócio, cobranças, contas reais, chamadas a LLM ou integrações que dependam de chaves. O aviso “Demonstração com dados fictícios” permanece visível no topo.
